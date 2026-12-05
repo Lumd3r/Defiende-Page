@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>defien.de is for sale</title>
+<meta name="description" content="The domain defien.de is available for purchase through Porkbun Marketplace. A short, memorable name for a security product, consultancy or research project.">
+<meta name="theme-color" content="#070B14">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23070B14'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%234FD1E8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #070B14;
+    --panel: #0D1424;
+    --ink: #E4ECF7;
+    --muted: #8FA3BF;
+    --accent: #4FD1E8;
+    --on-accent: #04121A;
+    --line: rgba(143, 163, 191, 0.22);
+    --grid: rgba(79, 209, 232, 0.07);
+    --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color-scheme: dark;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    min-height: 100vh;
+    min-height: 100svh;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+  }
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image:
+      linear-gradient(var(--grid) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 48px 48px;
+    -webkit-mask-image: radial-gradient(ellipse 80% 70% at 20% 15%, #000 0%, transparent 75%);
+            mask-image: radial-gradient(ellipse 80% 70% at 20% 15%, #000 0%, transparent 75%);
+  }
+
+  .wrap {
+    width: 100%;
+    max-width: 75rem;
+    margin: 0 auto;
+    padding-left: clamp(1.25rem, 5vw, 3rem);
+    padding-right: clamp(1.25rem, 5vw, 3rem);
+  }
+
+  .top {
+    padding-top: clamp(1.25rem, 3vw, 2rem);
+    padding-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    color: var(--muted);
+    font-family: var(--mono);
+    font-size: 0.9rem;
+  }
+  .top .dot {
+    width: 0.55rem;
+    height: 0.55rem;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 4px rgba(79, 209, 232, 0.16);
+    flex: none;
+  }
+
+  main {
+    padding-top: clamp(2rem, 7vw, 5rem);
+    padding-bottom: clamp(2rem, 6vw, 4rem);
+    align-self: center;
+  }
+  h1 {
+    margin: 0;
+    font-family: var(--mono);
+    font-weight: 700;
+    font-size: clamp(2.25rem, 10.5vw, 8.75rem);
+    line-height: 1;
+    letter-spacing: -0.045em;
+    white-space: nowrap;
+    clip-path: inset(0 0 0 0);
+    animation: type 0.9s steps(9, end) both;
+  }
+  h1 .dot-tld { color: var(--accent); }
+
+  .cols {
+    margin-top: clamp(2rem, 5vw, 3.5rem);
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    gap: 2.5rem clamp(2rem, 6vw, 5rem);
+    align-items: start;
+  }
+  .lede {
+    margin: 0;
+    max-width: 32rem;
+    color: var(--muted);
+    font-size: 1.1875rem;
+  }
+  .actions {
+    margin-top: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.9rem;
+  }
+  .btn {
+    display: inline-block;
+    padding: 0.85rem 1.5rem;
+    border-radius: 6px;
+    font-family: var(--sans);
+    font-weight: 600;
+    font-size: 1rem;
+    text-decoration: none;
+    border: 1px solid var(--accent);
+    transition: background-color .2s, color .2s;
+  }
+  .btn-primary { background: var(--accent); color: var(--on-accent); }
+  .btn-primary:hover { background: transparent; color: var(--accent); }
+  .btn-ghost { background: transparent; color: var(--accent); }
+  .btn-ghost:hover { background: var(--accent); color: var(--on-accent); }
+  .btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+
+  .record {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 1.25rem 1.4rem 1.1rem;
+    margin: 0;
+  }
+  .record h2 {
+    margin: 0 0 0.9rem;
+    font-size: 1rem;
+    font-weight: 600;
+  }
+  .record dl { margin: 0; }
+  .row {
+    display: flex;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding: 0.6rem 0;
+    border-top: 1px solid var(--line);
+    font-family: var(--mono);
+    font-size: 0.9rem;
+  }
+  .row dt { color: var(--muted); }
+  .row dd { margin: 0; text-align: right; }
+  .row dd.ok { color: var(--accent); }
+  #price-row { display: none; }
+  #price-row.on { display: flex; }
+
+  footer {
+    border-top: 1px solid var(--line);
+    padding-top: 1.1rem;
+    padding-bottom: clamp(1.25rem, 3vw, 2rem);
+    color: var(--muted);
+    font-size: 0.9375rem;
+  }
+
+  @media (max-width: 52rem) {
+    .cols { grid-template-columns: 1fr; }
+  }
+
+  @keyframes type {
+    from { clip-path: inset(0 100% 0 0); }
+    to   { clip-path: inset(0 0 0 0); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    h1 { animation: none; }
+    .btn { transition: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top wrap">
+  <span class="dot" aria-hidden="true"></span>
+  <span>available for acquisition</span>
+</header>
+
+<main class="wrap">
+  <h1 aria-label="defien.de">defien<span class="dot-tld">.</span>de</h1>
+
+  <div class="cols">
+    <div>
+      <p class="lede">A short, memorable name for a security product, consultancy or research project. Six letters, no hyphens, and a .de extension.</p>
+      <div class="actions">
+        <a class="btn btn-primary" id="buy" href="#">Buy now</a>
+        <a class="btn btn-ghost" id="offer" href="#">Make an offer</a>
+      </div>
+    </div>
+
+    <section class="record" aria-labelledby="rec-title">
+      <h2 id="rec-title">Domain record</h2>
+      <dl>
+        <div class="row"><dt>domain</dt><dd>defien.de</dd></div>
+        <div class="row"><dt>status</dt><dd class="ok">available</dd></div>
+        <div class="row" id="price-row"><dt>price</dt><dd id="price-value"></dd></div>
+        <div class="row"><dt>extension</dt><dd>.de (Germany)</dd></div>
+        <div class="row"><dt>checkout</dt><dd>Porkbun Marketplace</dd></div>
+        <div class="row"><dt>transfer</dt><dd>instant after payment</dd></div>
+      </dl>
+    </section>
+  </div>
+</main>
+
+<footer class="wrap">
+  Payment and ownership transfer are handled by Porkbun Marketplace.
+</footer>
+
+<script>
+  // ====== EDIT ONLY THIS BLOCK ======
+  var CONFIG = {
+    buyUrl: "https://porkbun.com/marketplace?mq=defien.de",
+    offerUrl: "https://porkbun.com/marketplace/offer/defien.de",
+    price: "$299"
+  };
+  // ==================================
+
+  (function () {
+    document.getElementById("buy").setAttribute("href", CONFIG.buyUrl);
+    document.getElementById("offer").setAttribute("href", CONFIG.offerUrl);
+
+    if (CONFIG.price) {
+      document.getElementById("price-value").textContent = CONFIG.price;
+      document.getElementById("price-row").className = "row on";
+    }
+  })();
+</script>
+</body>
+</html>
