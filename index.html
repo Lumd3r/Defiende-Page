@@ -3,365 +3,281 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>defien.de en venta</title>
-<meta name="description" content="El dominio defien.de está disponible a través de Porkbun Marketplace. Un nombre corto y memorable para ciberseguridad, consultoría o investigación.">
-<meta name="theme-color" content="#070B14">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23070B14'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%234FD1E8'/%3E%3C/svg%3E">
+<title>defien.de — En venta</title>
+<meta name="description" content="Este dominio está disponible para adquisición. Transferencia segura gestionada a través de Porkbun Marketplace.">
+<meta name="theme-color" content="#0B0B0C">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #070B14;
-    --panel: #0D1424;
-    --ink: #E4ECF7;
-    --muted: #8FA3BF;
-    --accent: #4FD1E8;
-    --on-accent: #04121A;
-    --line: rgba(143, 163, 191, 0.22);
-    --grid: rgba(79, 209, 232, 0.07);
-    --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --bg: #0B0B0C;
+    --ink: #F2F2F0;
+    --muted: #8E8E93;
+    --hairline: rgba(242, 242, 240, 0.14);
+    --btn-bg: #F2F2F0;
+    --btn-ink: #0B0B0C;
+    --serif: "Newsreader", Georgia, "Times New Roman", serif;
+    --sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     color-scheme: dark;
   }
 
-  *, *::before, *::after { box-sizing: border-box; }
-  html, body { margin: 0; }
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+  }
+
   body {
     min-height: 100vh;
     min-height: 100svh;
-    background: var(--bg);
+    background-color: var(--bg);
     color: var(--ink);
     font-family: var(--sans);
-    font-size: 1.0625rem;
-    line-height: 1.6;
+    font-size: 1rem;
+    line-height: 1.5;
     -webkit-font-smoothing: antialiased;
-    display: grid;
-    grid-template-rows: auto 1fr auto;
-  }
-  /* Faint blueprint grid that fades out from the top left */
-  body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    z-index: -1;
-    pointer-events: none;
-    background-image:
-      linear-gradient(var(--grid) 1px, transparent 1px),
-      linear-gradient(90deg, var(--grid) 1px, transparent 1px);
-    background-size: 48px 48px;
-    -webkit-mask-image: radial-gradient(ellipse 80% 70% at 20% 15%, #000 0%, transparent 75%);
-            mask-image: radial-gradient(ellipse 80% 70% at 20% 15%, #000 0%, transparent 75%);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
   }
 
-  .wrap {
+  .container {
     width: 100%;
-    max-width: 75rem;
+    max-width: 68rem;
     margin: 0 auto;
-    padding-left: clamp(1.25rem, 5vw, 3rem);
-    padding-right: clamp(1.25rem, 5vw, 3rem);
+    padding-left: clamp(1.5rem, 6vw, 4rem);
+    padding-right: clamp(1.5rem, 6vw, 4rem);
   }
 
-  /* Top bar */
-  .top {
-    padding-top: clamp(1.25rem, 3vw, 2rem);
-    padding-bottom: 1rem;
+  header {
+    padding-top: clamp(1.5rem, 4vw, 2.5rem);
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
+  }
+
+  .status {
+    font-size: 0.875rem;
     color: var(--muted);
-    font-family: var(--mono);
-    font-size: 0.9rem;
+    letter-spacing: 0.01em;
+    margin: 0;
   }
-  .status-wrap {
-    display: flex;
-    align-items: center;
-    gap: 0.65rem;
-  }
-  .top .dot {
-    width: 0.55rem;
-    height: 0.55rem;
-    border-radius: 50%;
-    background: var(--accent);
-    box-shadow: 0 0 0 4px rgba(79, 209, 232, 0.16);
-    flex: none;
-  }
-  .lang-switch {
+
+  .lang {
     display: inline-flex;
-    border: 1px solid var(--line);
-    border-radius: 5px;
-    overflow: hidden;
-    background: var(--panel);
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.8125rem;
   }
-  .lang-btn {
+
+  .lang button {
     appearance: none;
-    background: transparent;
+    background: none;
     border: 0;
+    padding: 0.15rem 0.25rem;
     color: var(--muted);
-    font-family: var(--mono);
-    font-size: 0.8rem;
-    padding: 0.3rem 0.6rem;
+    font-family: var(--sans);
+    font-size: 0.8125rem;
     cursor: pointer;
-    transition: background-color .15s, color .15s;
-  }
-  .lang-btn[aria-pressed="true"] {
-    background: var(--accent);
-    color: var(--on-accent);
-    font-weight: 700;
-  }
-  .lang-btn:focus-visible {
-    outline: 2px solid var(--ink);
-    outline-offset: -2px;
   }
 
-  /* Hero */
+  .lang button[aria-pressed="true"] {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .lang span {
+    color: var(--hairline);
+    user-select: none;
+  }
+
   main {
-    padding-top: clamp(2rem, 7vw, 5rem);
-    padding-bottom: clamp(2rem, 6vw, 4rem);
-    align-self: center;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
   }
-  h1 {
-    margin: 0;
-    font-family: var(--mono);
-    font-weight: 700;
-    font-size: clamp(2.25rem, 10.5vw, 8.75rem);
-    line-height: 1;
-    letter-spacing: -0.045em;
-    white-space: nowrap;
-    animation: reveal 0.55s ease-out both;
-  }
-  h1 .dot-tld { color: var(--accent); }
 
-  .cols {
-    margin-top: clamp(2rem, 5vw, 3.5rem);
-    display: grid;
-    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
-    gap: 2.5rem clamp(2rem, 6vw, 5rem);
-    align-items: start;
-  }
-  .lede {
+  .domain-name {
     margin: 0;
-    max-width: 34rem;
-    color: var(--muted);
-    font-size: 1.1875rem;
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(3.5rem, 13vw, 9.5rem);
+    line-height: 0.98;
+    letter-spacing: -0.03em;
+    color: var(--ink);
   }
-  .actions {
-    margin-top: 2rem;
+
+  .summary {
+    margin: 1.25rem 0 0;
+    max-width: 38rem;
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    color: var(--muted);
+  }
+
+  .meta-bar {
+    margin-top: clamp(2.25rem, 5vh, 4rem);
+    padding-top: 1.75rem;
+    border-top: 1px solid var(--hairline);
     display: flex;
     flex-wrap: wrap;
-    gap: 0.9rem;
-  }
-  .btn {
-    display: inline-block;
-    padding: 0.85rem 1.5rem;
-    border-radius: 6px;
-    font-family: var(--sans);
-    font-weight: 600;
-    font-size: 1rem;
-    text-decoration: none;
-    border: 1px solid var(--accent);
-    transition: background-color .2s, color .2s;
-  }
-  .btn-primary { background: var(--accent); color: var(--on-accent); }
-  .btn-primary:hover { background: transparent; color: var(--accent); }
-  .btn-ghost { background: transparent; color: var(--accent); }
-  .btn-ghost:hover { background: var(--accent); color: var(--on-accent); }
-  .btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
-
-  /* Record panel */
-  .record {
-    background: var(--panel);
-    border: 1px solid var(--line);
-    border-radius: 8px;
-    padding: 1.25rem 1.4rem 1.1rem;
-    margin: 0;
-  }
-  .record h2 {
-    margin: 0 0 0.9rem;
-    font-size: 1rem;
-    font-weight: 600;
-  }
-  .record dl { margin: 0; }
-  .row {
-    display: flex;
+    align-items: baseline;
     justify-content: space-between;
-    gap: 1.5rem;
-    padding: 0.6rem 0;
-    border-top: 1px solid var(--line);
-    font-family: var(--mono);
-    font-size: 0.9rem;
+    gap: 1.5rem 2.5rem;
   }
-  .row dt { color: var(--muted); }
-  .row dd { margin: 0; text-align: right; }
-  .row dd.ok { color: var(--accent); }
-  #price-row { display: none; }
-  #price-row.on { display: flex; }
 
-  /* Footer */
-  footer {
-    border-top: 1px solid var(--line);
-    padding-top: 1.1rem;
-    padding-bottom: clamp(1.25rem, 3vw, 2rem);
+  .price-block {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+
+  .price-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
     color: var(--muted);
+  }
+
+  .price-value {
+    font-size: 1.5rem;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+
+  .cta {
+    display: inline-block;
+    padding: 0.85rem 1.75rem;
+    background-color: var(--btn-bg);
+    color: var(--btn-ink);
+    text-decoration: none;
     font-size: 0.9375rem;
+    font-weight: 500;
+    border-radius: 2px;
   }
 
-  @media (max-width: 52rem) {
-    .cols { grid-template-columns: 1fr; }
+  .cta:focus-visible,
+  .lang button:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 3px;
   }
 
-  @keyframes reveal {
-    from { opacity: 0; transform: translateY(8px); }
-    to   { opacity: 1; transform: translateY(0); }
+  footer {
+    padding-bottom: clamp(1.5rem, 4vw, 2.5rem);
+    font-size: 0.8125rem;
+    color: var(--muted);
   }
-  @media (prefers-reduced-motion: reduce) {
-    h1 { animation: none; }
-    .btn, .lang-btn { transition: none; }
+
+  footer p {
+    margin: 0;
   }
 </style>
 </head>
 <body>
 
-<header class="top wrap">
-  <div class="status-wrap">
-    <span class="dot" aria-hidden="true"></span>
-    <span id="status-top">disponible para adquisición</span>
-  </div>
-  <div class="lang-switch" role="group" aria-label="Idioma / Language">
-    <button type="button" class="lang-btn" id="btn-es" aria-pressed="true">ES</button>
-    <button type="button" class="lang-btn" id="btn-en" aria-pressed="false">EN</button>
-  </div>
-</header>
+  <header class="container">
+    <p class="status" id="status-text"></p>
+    <nav class="lang" aria-label="Language">
+      <button type="button" id="lang-es" aria-pressed="true">ES</button>
+      <span aria-hidden="true">/</span>
+      <button type="button" id="lang-en" aria-pressed="false">EN</button>
+    </nav>
+  </header>
 
-<main class="wrap">
-  <h1 aria-label="defien.de">defien<span class="dot-tld">.</span>de</h1>
+  <main class="container">
+    <h1 class="domain-name">defien.de</h1>
+    <p class="summary" id="summary-text"></p>
 
-  <div class="cols">
-    <div>
-      <p class="lede" id="lede"></p>
-      <div class="actions">
-        <a class="btn btn-primary" id="buy" href="#"></a>
-        <a class="btn btn-ghost" id="offer" href="#"></a>
+    <div class="meta-bar">
+      <div class="price-block" id="price-block">
+        <span class="price-label" id="price-label"></span>
+        <span class="price-value" id="price-value"></span>
       </div>
+
+      <a class="cta" id="action-link" href="#"></a>
     </div>
+  </main>
 
-    <section class="record" aria-labelledby="rec-title">
-      <h2 id="rec-title"></h2>
-      <dl>
-        <div class="row"><dt id="k-domain"></dt><dd>defien.de</dd></div>
-        <div class="row"><dt id="k-status"></dt><dd class="ok" id="v-status"></dd></div>
-        <div class="row" id="price-row"><dt id="k-price"></dt><dd id="price-value"></dd></div>
-        <div class="row"><dt id="k-ext"></dt><dd id="v-ext"></dd></div>
-        <div class="row"><dt id="k-checkout"></dt><dd>Porkbun Marketplace</dd></div>
-        <div class="row"><dt id="k-transfer"></dt><dd id="v-transfer"></dd></div>
-      </dl>
-    </section>
-  </div>
-</main>
+  <footer class="container">
+    <p id="transfer-note"></p>
+  </footer>
 
-<footer class="wrap" id="footer"></footer>
+  <script>
+    const CONFIG = {
+      lang: "es",
+      price: "$299 USD",
+      actionUrl: "https://porkbun.com/marketplace?mq=defien.de"
+    };
 
-<script>
-  // ====== EDIT ONLY THIS BLOCK ======
-  var CONFIG = {
-    defaultLang: "es",                                           // "es" or "en"
-    buyUrl: "https://porkbun.com/marketplace?mq=defien.de",      // <- Porkbun Marketplace link
-    offerUrl: "https://porkbun.com/marketplace/offer/defien.de", // <- Porkbun offer form
-    price: "$299"                                                // <- "" hides the price
-  };
-  // ==================================
+    const COPY = {
+      es: {
+        title: "defien.de — En venta",
+        description: "Un nombre directo y memorable para ciberseguridad, privacidad, defensa legal o campañas de protección, con raíz de seis letras y sin guiones.",
+        status: "Este dominio está disponible para adquisición",
+        summary: "Un nombre directo y memorable para ciberseguridad, privacidad, defensa legal o campañas de protección, con raíz de seis letras y sin guiones.",
+        priceLabel: "Precio de venta",
+        cta: "Adquirir dominio",
+        transfer: "Transferencia segura gestionada a través de Porkbun Marketplace."
+      },
+      en: {
+        title: "defien.de — For Sale",
+        description: "A short, memorable name for a security product, consultancy or research project.",
+        status: "This domain is available for acquisition",
+        summary: "A short, memorable name for a security product, consultancy or research project.",
+        priceLabel: "Asking price",
+        cta: "Acquire domain",
+        transfer: "Secure transfer handled through Porkbun Marketplace."
+      }
+    };
 
-  var I18N = {
-    es: {
-      htmlLang: "es",
-      title: "defien.de en venta",
-      description: "El dominio defien.de está disponible a través de Porkbun Marketplace. Un nombre corto y memorable para ciberseguridad, consultoría o investigación.",
-      statusTop: "disponible para adquisición",
-      lede: "Un nombre corto y memorable para un producto de seguridad, consultoría o proyecto de investigación. Raíz de seis letras, sin guiones y extensión .de.",
-      buy: "Comprar ahora",
-      offer: "Hacer una oferta",
-      recTitle: "Ficha del dominio",
-      kDomain: "dominio",
-      kStatus: "estado",
-      vStatus: "disponible",
-      kPrice: "precio",
-      kExt: "extensión",
-      vExt: ".de (Alemania)",
-      kCheckout: "compra",
-      kTransfer: "transferencia",
-      vTransfer: "gestionada por Porkbun",
-      footer: "El pago y la transferencia de titularidad se gestionan a través de Porkbun Marketplace."
-    },
-    en: {
-      htmlLang: "en",
-      title: "defien.de is for sale",
-      description: "The domain defien.de is available for purchase through Porkbun Marketplace. A short, memorable name for a security product, consultancy or research project.",
-      statusTop: "available for acquisition",
-      lede: "A short, memorable name for a security product, consultancy or research project. Six-letter root, no hyphens, and a .de extension.",
-      buy: "Buy now",
-      offer: "Make an offer",
-      recTitle: "Domain record",
-      kDomain: "domain",
-      kStatus: "status",
-      vStatus: "available",
-      kPrice: "price",
-      kExt: "extension",
-      vExt: ".de (Germany)",
-      kCheckout: "checkout",
-      kTransfer: "transfer",
-      vTransfer: "handled via Porkbun",
-      footer: "Payment and ownership transfer are handled by Porkbun Marketplace."
-    }
-  };
+    (function init() {
+      const actionEl = document.getElementById("action-link");
+      const priceBlockEl = document.getElementById("price-block");
+      const priceValueEl = document.getElementById("price-value");
+      const summaryEl = document.getElementById("summary-text");
+      const metaDescEl = document.querySelector('meta[name="description"]');
+      const btnEs = document.getElementById("lang-es");
+      const btnEn = document.getElementById("lang-en");
 
-  (function () {
-    document.getElementById("buy").setAttribute("href", CONFIG.buyUrl);
-    document.getElementById("offer").setAttribute("href", CONFIG.offerUrl);
+      actionEl.setAttribute("href", CONFIG.actionUrl);
 
-    if (CONFIG.price) {
-      document.getElementById("price-value").textContent = CONFIG.price;
-      document.getElementById("price-row").className = "row on";
-    }
+      if (CONFIG.price && CONFIG.price.trim() !== "") {
+        priceValueEl.textContent = CONFIG.price.trim();
+        priceBlockEl.style.display = "flex";
+      } else {
+        priceBlockEl.style.display = "none";
+      }
 
-    function applyLang(lang) {
-      var t = I18N[lang] || I18N.es;
-      var activeKey = I18N[lang] ? lang : "es";
+      function setLanguage(lang) {
+        const current = COPY[lang] ? lang : "es";
+        const strings = COPY[current];
 
-      document.documentElement.lang = t.htmlLang;
-      document.title = t.title;
+        document.documentElement.lang = current;
+        document.title = strings.title;
+        if (metaDescEl) {
+          metaDescEl.setAttribute("content", strings.description);
+        }
+        document.getElementById("status-text").textContent = strings.status;
+        summaryEl.textContent = strings.summary;
+        document.getElementById("price-label").textContent = strings.priceLabel;
+        actionEl.textContent = strings.cta;
+        document.getElementById("transfer-note").textContent = strings.transfer;
 
-      var metaDesc = document.querySelector('meta[name="description"]');
-      if (metaDesc) metaDesc.setAttribute("content", t.description);
+        btnEs.setAttribute("aria-pressed", current === "es" ? "true" : "false");
+        btnEn.setAttribute("aria-pressed", current === "en" ? "true" : "false");
+      }
 
-      document.getElementById("status-top").textContent = t.statusTop;
-      document.getElementById("lede").textContent = t.lede;
-      document.getElementById("buy").textContent = t.buy;
-      document.getElementById("offer").textContent = t.offer;
-      document.getElementById("rec-title").textContent = t.recTitle;
-      document.getElementById("k-domain").textContent = t.kDomain;
-      document.getElementById("k-status").textContent = t.kStatus;
-      document.getElementById("v-status").textContent = t.vStatus;
-      document.getElementById("k-price").textContent = t.kPrice;
-      document.getElementById("k-ext").textContent = t.kExt;
-      document.getElementById("v-ext").textContent = t.vExt;
-      document.getElementById("k-checkout").textContent = t.kCheckout;
-      document.getElementById("k-transfer").textContent = t.kTransfer;
-      document.getElementById("v-transfer").textContent = t.vTransfer;
-      document.getElementById("footer").textContent = t.footer;
+      btnEs.addEventListener("click", function () { setLanguage("es"); });
+      btnEn.addEventListener("click", function () { setLanguage("en"); });
 
-      document.getElementById("btn-es").setAttribute("aria-pressed", activeKey === "es" ? "true" : "false");
-      document.getElementById("btn-en").setAttribute("aria-pressed", activeKey === "en" ? "true" : "false");
-    }
-
-    document.getElementById("btn-es").addEventListener("click", function () { applyLang("es"); });
-    document.getElementById("btn-en").addEventListener("click", function () { applyLang("en"); });
-
-    applyLang(CONFIG.defaultLang);
-  })();
-</script>
+      setLanguage(CONFIG.lang);
+    })();
+  </script>
 </body>
 </html>
-```[cite: 4]
-
-Si quieres que en español el tono sea más orientado a marca/proyecto (por ejemplo, *"defiende"* en ciberseguridad, legal o campañas) en lugar de una traducción literal del inglés, te ajusto el párrafo principal en un momento.
